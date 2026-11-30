@@ -71,9 +71,9 @@
 
 - id: tsunagu
   name: Tsunagu
-  url: https://github.com/DhruvSood05/tsunagu
-  repo: DhruvSood05/tsunagu
-  author: "@DhruvSood05"
+  url: https://github.com/dhruvvsood/tsunagu
+  repo: dhruvvsood/tsunagu
+  author: "@dhruvvsood"
   category: email-calendar
   kind: [oss]
   lang: [ts]
@@ -787,9 +787,9 @@
 
 - id: hedwigs
   name: Hedwigs
-  url: https://github.com/gourav-swami/sparrow-
-  repo: gourav-swami/sparrow-
-  author: "@gourav-swami"
+  url: https://github.com/Mayank-saraswal/jacksparrow
+  repo: Mayank-saraswal/jacksparrow
+  author: "@Mayank-saraswal"
   category: productivity
   event: ChaiCode cohort
   kind: [oss]
@@ -797,7 +797,7 @@
   corsair: [gmail, googlecalendar, slack, linear, notion, outlook, asana, cal, calendly, fireflies, hubspot, intercom, jira, teams, todoist, zendesk, zoom]
   evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/slack; createCorsair in src/server/corsair.ts
   description: A shared inbox and AI chief of staff that scores email, drafts replies and schedules across Gmail, Outlook, Slack, Linear and other tools.
-  created: 2026-09-12
+  created: 2026-06-11
   added: 2026-11-20
   verified: true
 
@@ -920,4 +920,353 @@
   description: A Chinese-language overview of Corsair that explains credential isolation, permissions and multi-tenancy with code samples.
   created: 2026-08-10
   added: 2026-11-20
+  verified: true
+
+- id: novus-mail
+  name: NovusMail
+  url: https://novus.vinayrp.in/
+  repo: GhostInHex/novus-mail
+  author: "@GhostInHex"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: corsair-email/package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/mcp; plugins listed in corsair-email/next.config.ts
+  description: Keyboard-first Gmail and Google Calendar workspace with a command palette and an AI assistant that drafts replies and proposes events for user approval.
+  created: 2026-06-17
+  added: 2026-11-22
+  verified: true
+
+- id: manish-dev38-tsunagu
+  name: Tsunagu
+  url: https://github.com/Manish-dev38/tsunagu
+  repo: Manish-dev38/tsunagu
+  author: "@Manish-dev38"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json lists corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar; scripts/corsair-setup.ts imports @corsair-dev/gmail.
+  description: Chat based Gmail and Google Calendar assistant that asks for approval before writes and also offers direct inbox and calendar views.
+  created: 2026-10-10
+  added: 2026-11-22
+  verified: true
+
+- id: undone-site
+  name: Undone
+  url: https://sidequesthq-site.vercel.app
+  repo: th-efool/undone-site
+  author: "@th-efool"
+  category: industry-apps
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [github, notion]
+  evidence: package.json lists corsair, @corsair-dev/github and @corsair-dev/notion; src/server/corsair.ts imports @corsair-dev/github.
+  description: Microlearning platform that turns YouTube videos, articles, GitHub repos and Notion pages into short lessons, adaptive feeds, cohorts and study rooms.
+  created: 2026-07-21
+  added: 2026-11-22
+  verified: true
+
+- id: personal-ai-dashboard
+  name: Personal AI Dashboard
+  url: https://personal-ai-dashboard-eight.vercel.app
+  repo: Arsh-Coding/Personal-Ai-Dashboard
+  author: "@Arsh-Coding"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, googlemeet]
+  evidence: package.json depends on corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/googlemeet; src/server/corsair.ts holds the multi-tenant Corsair instance.
+  description: A multi-user dashboard for Gmail, Google Calendar and Google Meet with an assistant that drafts emails and schedules meetings for you to confirm.
+  created: 2026-08-03
+  added: 2026-11-22
+  verified: true
+
+- id: noctra
+  name: Noctra
+  url: https://github.com/AbhinavBist-01/noctra
+  repo: AbhinavBist-01/noctra
+  author: "@AbhinavBist-01"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: package.json lists corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp; src/server/corsair.ts imports @corsair-dev/gmail.
+  description: An email and calendar dashboard that manages Gmail and Google Calendar through natural language commands, with a local Postgres cache.
+  created: 2026-06-11
+  added: 2026-11-22
+  verified: true
+
+- id: noclickmail
+  name: Orion
+  url: https://orion.arnabsamanta.in/
+  repo: learner-enthusiast/NoClickMail
+  author: "@learner-enthusiast"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: apps/api/package.json declares @corsair-dev/gmail; apps/api/src/scripts/corsair-setup.ts sets up gmail and googlecalendar integrations.
+  description: An AI assistant for Gmail and Google Calendar that syncs mail and events, summarizes threads, drafts replies and schedules meetings.
+  created: 2026-06-16
+  added: 2026-11-22
+  verified: true
+
+- id: camail
+  name: Camail
+  url: https://camail.kushagratrivedi.me
+  repo: kushagratrvd/Camail
+  author: "@kushagratrvd"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json lists corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp; src/server/corsair.ts imports @corsair-dev/gmail.
+  description: Chat assistant that reads, drafts and replies to Gmail and schedules Google Calendar events using your own model API key.
+  created: 2026-06-14
+  added: 2026-11-22
+  verified: true
+
+- id: care360-app
+  name: CARE360
+  url: https://github.com/Utkarshkumar005/care360-app
+  repo: Utkarshkumar005/care360-app
+  author: "@Utkarshkumar005"
+  category: industry-apps
+  kind: [oss]
+  lang: [ts]
+  corsair: [github]
+  evidence: package.json lists corsair and @corsair-dev/github; src/server/corsair.ts calls createCorsair with the GitHub plugin.
+  description: Healthcare platform with patient, doctor, pharmacy and admin portals that files GitHub issues through Corsair when pharmacy stock runs out.
+  created: 2026-09-11
+  added: 2026-11-22
+  event: Hack & Build 2026
+  verified: true
+
+- id: thetejascodes-meridian
+  name: Meridian
+  url: https://github.com/thetejascodes/Meridian
+  repo: thetejascodes/Meridian
+  author: "@thetejascodes"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json lists corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar; src/server/corsair.ts sets up the Corsair instance with plugins and tenancy.
+  description: Gmail and Google Calendar client for searching, drafting and sending mail and creating events, with webhooks syncing a local Postgres cache.
+  created: 2026-06-14
+  added: 2026-11-22
+  event: ChaiCode cohort
+  verified: true
+
+- id: reposcout
+  name: RepoScout
+  url: https://github.com/sujal12344/repoScout
+  repo: sujal12344/repoScout
+  author: "@sujal12344"
+  category: research-intel
+  kind: [oss]
+  lang: [ts]
+  corsair: [github]
+  evidence: package.json lists @corsair-dev/github and @corsair-dev/cli; src/server/corsair.ts sets up the Corsair GitHub plugin.
+  description: CLI that uses Gemini and the GitHub API to find trending repos and beginner-friendly issues matched to your skills.
+  created: 2026-07-11
+  added: 2026-11-25
+  verified: true
+
+- id: github-analyser
+  name: Gitzy
+  url: https://github.com/koushikmanchikanti11/github-analyser
+  repo: koushikmanchikanti11/github-analyser
+  author: "@koushikmanchikanti11"
+  category: ops-automation
+  kind: [oss]
+  lang: [ts]
+  corsair: [github, gmail]
+  evidence: package.json lists corsair, @corsair-dev/github and @corsair-dev/gmail; lib/corsair/client.ts sets up the Corsair client with the Gmail plugin.
+  description: A Next.js app that analyses GitHub activity with OpenAI and sends email reports through Gmail.
+  created: 2026-06-08
+  added: 2026-11-25
+  verified: true
+
+- id: saydo
+  name: SayDo
+  url: https://github.com/paramveer-cyber/SayDo
+  repo: paramveer-cyber/SayDo
+  author: "@paramveer-cyber"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: README.md lists @corsair-dev/gmail and @corsair-dev/googlecalendar as backend dependencies and describes backend/src/corsair.ts as the Corsair instance with Gmail and Calendar plugins.
+  description: Gmail and Google Calendar assistant with a Gemini agent that triages mail, manages events and runs background Inngest workflows.
+  created: 2026-06-17
+  added: 2026-11-25
+  verified: true
+
+- id: super
+  name: Super
+  url: https://supamail-five.vercel.app
+  repo: SHIVAMYADAV25/super
+  author: "@SHIVAMYADAV25"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: package.json lists corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp; src/server/lib/corsair.ts holds the Corsair singleton and getTenant().
+  description: Gmail and Google Calendar client with an AI chat agent, LLM email prioritisation, semantic search and real-time sync.
+  created: 2026-06-09
+  added: 2026-11-25
+  verified: true
+
+- id: ciel
+  name: Ciel
+  url: https://ciel.mistjs.com/
+  repo: mistjsxr/ciel
+  author: "@mistjsxr"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar; createCorsair in src/lib/corsair.ts
+  description: AI assistant that syncs Gmail and Google Calendar, ranks emails by priority, offers semantic search, and drafts replies through a chat agent.
+  created: 2026-06-08
+  added: 2026-11-25
+  verified: true
+
+- id: betterspace
+  name: BetterSpace
+  url: https://github.com/TheSoumenMondal/betterspace
+  repo: TheSoumenMondal/betterspace
+  author: "@TheSoumenMondal"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json lists corsair 0.1.74, @corsair-dev/gmail and @corsair-dev/googlecalendar; src/corsair.ts imports @corsair-dev/gmail.
+  description: An AI workspace that connects Gmail and Google Calendar to organize email, manage meetings and automate follow-ups.
+  created: 2026-06-10
+  added: 2026-11-25
+  verified: true
+
+- id: orbit-command-inbox
+  name: Tacta Workspace
+  url: https://orbit-command-inbox.vercel.app
+  repo: Subhrangsu90/orbit-command-inbox
+  author: "@Subhrangsu90"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, github, teams, mcp]
+  evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/github, @corsair-dev/teams, @corsair-dev/mcp; createCorsair in src/server/corsair.ts
+  description: An AI inbox and calendar workspace for Gmail and Google Calendar with email triage, scheduling, command shortcuts and a chat agent.
+  created: 2026-06-12
+  added: 2026-11-25
+  verified: true
+
+- id: unigent
+  name: Unigent
+  url: https://github.com/shyamhz/unigent
+  repo: shyamhz/unigent
+  author: "@shyamhz"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/app; createClient from @corsair-dev/app in src/server/services/corsair-hosted.ts
+  description: A keyboard-first dashboard where an AI agent triages Gmail, drafts and sends email, and schedules Google Calendar events from natural language commands.
+  created: 2026-06-16
+  added: 2026-11-25
+  verified: true
+
+- id: mailyflow-an-ai-first-email-client
+  name: MailyFlow
+  url: https://mailyflow.in
+  repo: PallabDev/MailyFlow-an-ai-first-email-client
+  author: "@PallabDev"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: package.json lists corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp; README points to src/lib/corsair/index.ts for the Corsair instance.
+  description: Email and calendar client on Gmail and Google Calendar with AI priority sorting, summaries, reply drafts and a chat assistant.
+  created: 2026-06-13
+  added: 2026-11-25
+  verified: true
+
+- id: slotnest
+  name: SlotNest
+  url: https://github.com/Rithb898/slotnest
+  repo: Rithb898/slotnest
+  author: "@Rithb898"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/mcp; createCorsair in server/corsair.ts
+  description: Next.js workspace for Gmail and Google Calendar triage, replies and scheduling, with approval steps before any outbound action.
+  created: 2026-06-11
+  added: 2026-11-25
+  verified: true
+
+- id: cruxsee
+  name: Cruxsee
+  url: https://github.com/jahanwee/cruxsee
+  repo: jahanwee/cruxsee
+  author: "@jahanwee"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: packages/corsair/src/index.ts imports @corsair-dev/gmail; README sets CORSAIR_KEK in .env
+  description: A keyboard-first AI assistant that drafts Gmail messages, schedules calendar events and fetches HackerNews stories, with user approval before actions.
+  created: 2026-06-15
+  added: 2026-11-25
+  verified: true
+
+- id: spamurai
+  name: Spamurai
+  url: https://github.com/Kunalmadoliya/corsair-hackathon
+  repo: Kunalmadoliya/corsair-hackathon
+  author: "@Kunalmadoliya"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar]
+  evidence: packages/services/package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/mcp; createCorsair in packages/services/corsair.ts
+  description: An AI workspace that connects Gmail and Google Calendar to read, search and send email and manage events through natural language.
+  created: 2026-06-13
+  added: 2026-11-25
+  event: ChaiCode cohort
+  verified: true
+
+- id: pulse
+  name: Pulse
+  url: https://github.com/Pratik4230/Pulse
+  repo: Pratik4230/Pulse
+  author: "@Pratik4230"
+  category: email-calendar
+  kind: [oss]
+  lang: [ts]
+  corsair: [gmail, googlecalendar, mcp]
+  evidence: package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar, @corsair-dev/mcp; createCorsair in features/integrations/core/corsair/corsair.ts
+  description: Keyboard-first Gmail and Google Calendar client with an AI chat that drafts replies and schedules meetings through Corsair MCP.
+  created: 2026-03-25
+  added: 2026-11-25
+  event: ChaiCode cohort
+  verified: true
+
+- id: mailformee
+  name: Mailformee
+  url: https://mailformee-web.vercel.app
+  repo: aizen2006/mailformee
+  author: "@aizen2006"
+  category: email-calendar
+  kind: [hosted, oss]
+  lang: [ts]
+  corsair: [gmail]
+  evidence: apps/backend/package.json has corsair, @corsair-dev/mcp; createCorsair with the Gmail plugin in packages/db/corsair/client.ts
+  description: An AI email assistant with a web dashboard and Chrome extension that drafts emails, replies and follow ups in your style and sends them through Gmail.
+  created: 2026-03-19
+  added: 2026-11-28
   verified: true

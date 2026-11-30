@@ -124,6 +124,361 @@
       "verdict": "held",
       "reason": "held: sets up Corsair but its alerts call Slack and GitHub directly",
       "date": "2026-11-20"
+    },
+    "linyiru/yc-oss-analytics": {
+      "verdict": "rejected",
+      "reason": "The Corsair hit is only analytics data about Corsair's own repo (data/repos/corsair.json), so the project does not itself use Corsair.",
+      "date": "2026-11-22"
+    },
+    "maksimpeterburgskiy/sounddeck-studio": {
+      "verdict": "rejected",
+      "reason": "This is a soundboard that uses the Corsair gaming hardware iCUE SDK (cue-sdk) for G-keys, not the Corsair agent integration layer, and it has no corsair or @corsair-dev dependency.",
+      "date": "2026-11-22"
+    },
+    "ghostinhex/novus-mail": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar workspace with visible Corsair use, including @corsair-dev/gmail in corsair-email/next.config.ts and @corsair-dev/app in the root package.json, plus a live deployment.",
+      "date": "2026-11-22"
+    },
+    "axiom-studio/mcps": {
+      "verdict": "rejected",
+      "reason": "This is a catalog of remote MCP servers in which Corsair appears only as one listed entry in a subfolder, so it is not a project built on Corsair.",
+      "date": "2026-11-22"
+    },
+    "bruceamoser/openbad": {
+      "verdict": "rejected",
+      "reason": "Corsair appears only in the archived v0 subfolder, while the current project is a Rust/Tauri DeepSeek coding harness that does not use Corsair.",
+      "date": "2026-11-22"
+    },
+    "manish-dev38/tsunagu": {
+      "verdict": "accepted",
+      "reason": "Independent Next.js Gmail and Calendar assistant that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar and sets them up in its own script.",
+      "date": "2026-11-22"
+    },
+    "namirali/companyenrich-integrations": {
+      "verdict": "rejected",
+      "reason": "This is a collection of CompanyEnrich adapters for many frameworks where Corsair sits in one subfolder as an unpublished plugin, not a project built on Corsair.",
+      "date": "2026-11-22"
+    },
+    "th-efool/undone-site": {
+      "verdict": "accepted",
+      "reason": "An independent, substantial learning platform that depends on corsair, @corsair-dev/github and @corsair-dev/notion to import GitHub repositories and Notion workspaces as lesson sources.",
+      "date": "2026-11-22"
+    },
+    "arsh-coding/personal-ai-dashboard": {
+      "verdict": "accepted",
+      "reason": "An independent Next.js dashboard that depends on corsair and the Gmail, Google Calendar and Google Meet plugins, with a real multi-tenant implementation and a live deployment.",
+      "date": "2026-11-22"
+    },
+    "reaperoak/forgeos": {
+      "verdict": "rejected",
+      "reason": "The only Corsair reference is a README in an integrations/corsair subfolder, with no root dependency or visible Corsair imports, so Corsair is not shown as a core part of the project.",
+      "date": "2026-11-22"
+    },
+    "0xteamhq/socket": {
+      "verdict": "rejected",
+      "reason": "Socket is an independent Rust integration library that only mentions @corsair-dev/slack in a research note about other tools, so it does not use Corsair.",
+      "date": "2026-11-22"
+    },
+    "abhinavbist-01/noctra": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar client that depends on corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp and imports them in src/server/corsair.ts.",
+      "date": "2026-11-22"
+    },
+    "learner-enthusiast/noclickmail": {
+      "verdict": "accepted",
+      "reason": "An independent, deployed Gmail and Calendar assistant that depends on @corsair-dev/gmail in apps/api/package.json and uses Corsair for OAuth connect, webhooks and data sync.",
+      "date": "2026-11-22"
+    },
+    "kushagratrvd/camail": {
+      "verdict": "accepted",
+      "reason": "An independent Next.js email and calendar assistant that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar and imports them in src/server/corsair.ts.",
+      "date": "2026-11-22"
+    },
+    "utkarshkumar005/care360-app": {
+      "verdict": "accepted",
+      "reason": "An outside healthcare platform that depends on corsair and @corsair-dev/github and calls createCorsair in src/server/corsair.ts to open GitHub procurement issues.",
+      "date": "2026-11-22"
+    },
+    "thetejascodes/meridian": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar client that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar, with a Corsair instance in src/server/corsair.ts and webhook sync.",
+      "date": "2026-11-22"
+    },
+    "tonystarkw12/nix-config": {
+      "verdict": "rejected",
+      "reason": "This is a personal server environment backup where @corsair-dev/github only appears as a line in a bun global package snapshot, not a project built on Corsair.",
+      "date": "2026-11-22"
+    },
+    "soumen0908/airlockv1": {
+      "verdict": "rejected",
+      "reason": "With no README, no description and no root package.json, the only sign of Corsair is one code search hit in a subfolder, which is not enough to show this is a real project rather than a bare test.",
+      "date": "2026-11-22"
+    },
+    "notlevi911/airlock": {
+      "verdict": "rejected",
+      "reason": "With no README, no description and no root package.json, there is not enough to show this is a real project rather than a bare test, even though a Gmail plugin import appears in airlock/src/server/corsair.ts.",
+      "date": "2026-11-22"
+    },
+    "h-anand21/hackathon": {
+      "verdict": "rejected",
+      "reason": "The only Corsair use is a reference in a test file (DootAi/test-inspect.js) inside a subfolder, with no README, no root package.json, and nothing showing a real project built on Corsair.",
+      "date": "2026-11-22"
+    },
+    "zeitgeistxx/ticket-star": {
+      "verdict": "rejected",
+      "reason": "The only Corsair trace is a mention of @corsair-dev/github in a corsair.md notes file, and no package.json or code shown imports a corsair or @corsair-dev package, so visible Corsair use is not demonstrated.",
+      "date": "2026-11-22"
+    },
+    "rony0000013/agenova": {
+      "verdict": "rejected",
+      "reason": "The only Corsair trace is a mention of \"@corsair-dev/github\" in a corsair.md notes file, with no Corsair dependency, import or MCP config visible in the Stellar marketplace code.",
+      "date": "2026-11-22"
+    },
+    "abhraneel2004/token_fund_new": {
+      "verdict": "rejected",
+      "reason": "The only Corsair trace is a mention of @corsair-dev/github in a reference doc (corsair.md), with no visible Corsair dependency, import, or MCP config in the shown files.",
+      "date": "2026-11-22"
+    },
+    "yogyaa20/chrono": {
+      "verdict": "rejected",
+      "reason": "With no README, no description and Corsair visible only in a corsair-service subfolder package.json, there is too little to show this is a real project rather than a test.",
+      "date": "2026-11-22"
+    },
+    "mayank-saraswal/corsair-agentsetup": {
+      "verdict": "rejected",
+      "reason": "It is a create-next-app scaffold with only the Corsair Hub GitHub setup steps added, a bare setup test rather than a real project.",
+      "date": "2026-11-22"
+    },
+    "nousresearch/hermes-agent": {
+      "verdict": "held",
+      "reason": "The Corsair entry in plugin-catalog/corsair.yaml was added by the Corsair team (PranayHaldiya, fac122c95), so it is not outside work.",
+      "date": "2026-11-30"
+    },
+    "thor726/thor-agent": {
+      "verdict": "rejected",
+      "reason": "This looks like a rebranded copy of the Hermes Agent repo (Nous Portal references remain), and Corsair appears only as one entry in a plugin catalog file, not as a meaningful part of the project.",
+      "date": "2026-11-25"
+    },
+    "ngpestelos-mirrors/hermes-agent": {
+      "verdict": "rejected",
+      "reason": "This is a mirror copy of NousResearch/hermes-agent rather than an original project, and Corsair only appears as one plugin-catalog entry among many.",
+      "date": "2026-11-25"
+    },
+    "onewhitepaper/aino": {
+      "verdict": "rejected",
+      "reason": "This is a rebranded copy of Hermes Agent where Corsair appears only as one entry in an inherited plugin catalog, not as something the project itself builds on.",
+      "date": "2026-11-25"
+    },
+    "filewrap/hermes": {
+      "verdict": "rejected",
+      "reason": "This looks like an unmarked copy of NousResearch's Hermes Agent, where Corsair appears only as one MCP entry in a plugin catalog rather than as the project's own integration layer.",
+      "date": "2026-11-25"
+    },
+    "dhruvvsood/tsunagu": {
+      "verdict": "accepted",
+      "reason": "Listed as tsunagu: the owner renamed DhruvSood05 to dhruvvsood.",
+      "date": "2026-11-25"
+    },
+    "divakardsp/negev": {
+      "verdict": "rejected",
+      "reason": "Although it depends on corsair and @corsair-dev/github, the README is the unchanged create-next-app boilerplate and nothing shown confirms a working project beyond an early scaffold, and its described Outlook and Gmail purpose doesn't match the GitHub-only Corsair use.",
+      "date": "2026-11-25"
+    },
+    "kartik82006/corsair_poc": {
+      "verdict": "rejected",
+      "reason": "It is a bare proof of concept that only wires the Corsair GitHub plugin into Express with a health check and a connect route, so it is not a real project.",
+      "date": "2026-11-25"
+    },
+    "hiteshdhayal/company-brain": {
+      "verdict": "rejected",
+      "reason": "The only visible Corsair use is a debug script, there is no README or root manifest showing a real project built on Corsair, so it reads as a bare test.",
+      "date": "2026-11-25"
+    },
+    "sujal12344/reposcout": {
+      "verdict": "accepted",
+      "reason": "An independent CLI that depends on @corsair-dev/github and imports it in src/server/corsair.ts to find repos and beginner-friendly issues for contributors.",
+      "date": "2026-11-25"
+    },
+    "koushikmanchikanti11/github-analyser": {
+      "verdict": "accepted",
+      "reason": "An independent Next.js app that depends on corsair, @corsair-dev/github and @corsair-dev/gmail, with Corsair client code in lib/corsair/client.ts.",
+      "date": "2026-11-25"
+    },
+    "paramveer-cyber/saydo": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Calendar assistant whose backend uses Corsair's @corsair-dev/gmail and @corsair-dev/googlecalendar plugins and a Corsair-backed MCP server, though the evidence comes from the README since there is no root package.json.",
+      "date": "2026-11-25"
+    },
+    "mayank-saraswal/jacksparrow": {
+      "verdict": "accepted",
+      "reason": "Listed as hedwigs, which pointed at a copy (gourav-swami/sparrow-) until 2026-11-30.",
+      "date": "2026-11-25"
+    },
+    "shivamyadav25/super": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar client that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar and uses Corsair for tenants, webhooks and MCP tools.",
+      "date": "2026-11-25"
+    },
+    "mistjsxr/ciel": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar assistant that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar, with a live hosted site.",
+      "date": "2026-11-25"
+    },
+    "thesoumenmondal/betterspace": {
+      "verdict": "accepted",
+      "reason": "An independent Next.js workspace app that depends on corsair and @corsair-dev/gmail and googlecalendar, with Corsair configured in src/corsair.ts.",
+      "date": "2026-11-25"
+    },
+    "subhrangsu90/orbit-command-inbox": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar command center app that lists corsair and several @corsair-dev plugins as dependencies in package.json.",
+      "date": "2026-11-25"
+    },
+    "shyamhz/unigent": {
+      "verdict": "accepted",
+      "reason": "An independent Next.js email and calendar dashboard that lists corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar as dependencies and has a Corsair setup script.",
+      "date": "2026-11-25"
+    },
+    "pallabdev/mailyflow-an-ai-first-email-client": {
+      "verdict": "accepted",
+      "reason": "An independent AI email and calendar client that depends on corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp, and uses them for Gmail, Calendar and agent tools.",
+      "date": "2026-11-25"
+    },
+    "ankitkumarhub/fly": {
+      "verdict": "rejected",
+      "reason": "With no README, no root package.json and no description, there is too little to confirm it is a real project beyond a single Corsair file, so a maintainer should check it by hand.",
+      "date": "2026-11-25"
+    },
+    "rithb898/slotnest": {
+      "verdict": "accepted",
+      "reason": "SlotNest is an independent Next.js inbox and calendar app that depends on corsair, @corsair-dev/gmail and @corsair-dev/googlecalendar for its Gmail and Calendar connections.",
+      "date": "2026-11-25"
+    },
+    "jahanwee/cruxsee": {
+      "verdict": "accepted",
+      "reason": "An independent AI assistant app for email and calendar that imports @corsair-dev/gmail in its own packages/corsair workspace package and configures a CORSAIR_KEK key.",
+      "date": "2026-11-25"
+    },
+    "kunalmadoliya/corsair-hackathon": {
+      "verdict": "accepted",
+      "reason": "An outside Gmail and Google Calendar workspace that imports @corsair-dev/gmail in its service layer, with a live deployment.",
+      "date": "2026-11-25"
+    },
+    "sameer-ts-tech/velocity-serve": {
+      "verdict": "rejected",
+      "reason": "It depends on Corsair, but with no README, description or homepage there is nothing to show it is a real project rather than a bare starter or test.",
+      "date": "2026-11-25"
+    },
+    "pratik4230/pulse": {
+      "verdict": "accepted",
+      "reason": "An independent Gmail and Google Calendar app that depends on corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp to run its AI agent, with a live deployment.",
+      "date": "2026-11-25"
+    },
+    "corpusiq/corpusiq-docs": {
+      "verdict": "rejected",
+      "reason": "This is a docs repo for CorpusIQ's own MCP product, and the only Corsair trace is a mention of mcp.corsair.dev inside a sweep notes markdown file, not a real use of Corsair.",
+      "date": "2026-11-28"
+    },
+    "q8imk/sana": {
+      "verdict": "rejected",
+      "reason": "This is a rebranded copy of Nous Research's Hermes Agent, and the Corsair MCP URL appears only in an inherited plugin catalog entry rather than as original work built on Corsair.",
+      "date": "2026-11-28"
+    },
+    "vivekyadav247/kriyzen": {
+      "verdict": "rejected",
+      "reason": "Corsair packages are listed as dependencies but the README states no Google integrations are implemented yet, so it is an early scaffold rather than a real project using Corsair.",
+      "date": "2026-11-28"
+    },
+    "br41s/hermes-sandbox": {
+      "verdict": "rejected",
+      "reason": "This is a copy of NousResearch's Hermes Agent repo where Corsair only appears as one MCP entry in a plugin catalog, not a project built on Corsair.",
+      "date": "2026-11-28"
+    },
+    "raynalei/progenesis": {
+      "verdict": "rejected",
+      "reason": "Corsair appears only as a plugin catalog entry in a hermes-agent subfolder of a repo with no README or description, so it is not a clear Corsair project.",
+      "date": "2026-11-28"
+    },
+    "sruhvx-jpg/svachalan": {
+      "verdict": "rejected",
+      "reason": "Corsair dependencies and a Gmail plugin file are present, but the README describes only a generic tRPC monorepo scaffold, so there is no clear evidence of a real project built on Corsair.",
+      "date": "2026-11-28"
+    },
+    "amito13/corsair": {
+      "verdict": "rejected",
+      "reason": "Although it depends on corsair and @corsair-dev/gmail, the repo has only the default bun init README and nothing to show it is more than a starter or test project.",
+      "date": "2026-11-28"
+    },
+    "369koushil/corsair_test": {
+      "verdict": "rejected",
+      "reason": "The repo is named corsair_test and reads as a personal test of the standard Corsair Gmail and Calendar with OpenAI Agents setup rather than a distinct project.",
+      "date": "2026-11-28"
+    },
+    "ayandi999/attempt2": {
+      "verdict": "rejected",
+      "reason": "It looks like a bare test setup with no README, no description and only a Corsair GitHub plugin config, so it is not a real project.",
+      "date": "2026-11-28"
+    },
+    "kunalmadoliya/corsair-fixed-repo": {
+      "verdict": "rejected",
+      "reason": "It looks like a bare test or setup scaffold: an empty README, the name 'corsair-fixed-repo', and a GitHub plugin plus OpenAI agents boilerplate with no described purpose, so it is not a real project.",
+      "date": "2026-11-28"
+    },
+    "amito13/corsair-integration-": {
+      "verdict": "rejected",
+      "reason": "It is an unnamed proof of concept with a default bun init README and no description, so it reads as a bare test rather than a real project.",
+      "date": "2026-11-28"
+    },
+    "abdullahatiq-dev/corsair-demo": {
+      "verdict": "rejected",
+      "reason": "It is a basic demo that wires the Corsair GitHub plugin to an OpenAI agent, essentially the standard quickstart example with little beyond it, so it reads as a tutorial copy or bare test rather than a real project.",
+      "date": "2026-11-28"
+    },
+    "lalit999999/corsair-practise": {
+      "verdict": "rejected",
+      "reason": "A practice repo with no README, a default package.json and only a Corsair setup file, so it is a bare test rather than a real project.",
+      "date": "2026-11-28"
+    },
+    "kushagratrvd/corsair": {
+      "verdict": "rejected",
+      "reason": "With no README, description or homepage, this looks like a bare setup of the Corsair Gmail and MCP packages on Express rather than a real project anyone can evaluate.",
+      "date": "2026-11-28"
+    },
+    "kunalmadoliya/corsair-poc": {
+      "verdict": "rejected",
+      "reason": "It is a bare proof of concept with a default bun init README and no described functionality, so it does not count as a real project.",
+      "date": "2026-11-28"
+    },
+    "kunalmadoliya/corsair-prac": {
+      "verdict": "rejected",
+      "reason": "A practice repo with the stock create-next-app README and no description, so it reads as a bare test of Corsair rather than a real project.",
+      "date": "2026-11-28"
+    },
+    "valherugr/bfme2": {
+      "verdict": "rejected",
+      "reason": "This is a BFME2 game mod where \"createCorsair\" refers to an in-game pirate ship unit in an INI file, not the Corsair integration layer.",
+      "date": "2026-11-28"
+    },
+    "theory903/aicp": {
+      "verdict": "rejected",
+      "reason": "Corsair appears only as a @corsair-dev/gmail dependency in one subfolder UI package of a large governance platform, and the README never mentions Corsair as part of how it works.",
+      "date": "2026-11-28"
+    },
+    "aizen2006/mailformee": {
+      "verdict": "accepted",
+      "reason": "An independent, working Gmail writing assistant whose bun.lock lists @corsair-dev/gmail, so the Corsair use can be checked in the repo.",
+      "date": "2026-11-28"
+    },
+    "nickbland/gamejam2023": {
+      "verdict": "rejected",
+      "reason": "This is a p5.js space game where createCorsair is a sprite factory for a Corsair ship, not a use of the Corsair integration layer, and it has no corsair dependency, imports or MCP URL.",
+      "date": "2026-11-28"
+    },
+    "gourav-swami/sparrow-": {
+      "verdict": "held",
+      "reason": "One-commit copy of Mayank-saraswal/jacksparrow (same README and package.json); the original is listed as hedwigs.",
+      "date": "2026-11-30"
     }
   }
 }
