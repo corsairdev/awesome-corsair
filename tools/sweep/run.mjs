@@ -3,17 +3,21 @@
 // .github/workflows/sweep.yml runs it and opens one pull request; nothing merges on its own, and every drafted
 // entry is `verified: false` until a maintainer opens the link.
 //
-// 1. Search GitHub code for Corsair markers (MARKERS below).
-// 2. Drop repos already listed, graded in the last 60 days (data/sweep-state.json), owned by the Corsair team, forks,
-//    archived, or with no visible Corsair use.
-// 3. Claude grades each against CONTRIBUTING.md and drafts the entry; scripts/build.mjs's own rules check it.
+// 1. Look up where every listed repo lives now. An owner rename or transfer moves a repo to a new path (GitHub
+//    keeps its id), so the sweep points the entry at the new path instead of drafting the repo as new.
+// 2. Search GitHub code for Corsair markers (MARKERS below).
+// 3. Drop repos already listed, graded in the last 60 days (data/sweep-state.json), owned by the Corsair team, forks,
+//    archived, or with no visible Corsair use. A repo whose README matches a listed entry's word for word is a
+//    re-upload: the newer of the two is the copy.
+// 4. Claude grades each against CONTRIBUTING.md and drafts the entry; scripts/build.mjs's own rules check it.
 //
 // Env: GITHUB_TOKEN (code search needs one), ANTHROPIC_API_KEY, MAX_CANDIDATES (default 25), DRY_RUN=1 to print
 // instead of writing, SWEEP_MODEL (default claude-opus-5-5).
 
+import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
@@ -45,9 +49,10 @@ function waitFor(res, body) {
   return said ? Number(said[1]) * 1000 : 60_000;
 }
 
-async function gh(path, tries = 8) {
+async function request(path, init = {}, tries = 8) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`https://api.github.com/${path}`, {
+      ...init,
       headers: { accept: "application/vnd.github+json", authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "x-github-api-version": "2022-11-28" },
     });
     if (res.ok) return res.json();
@@ -60,6 +65,68 @@ async function gh(path, tries = 8) {
     console.log(`GitHub rate limit on ${path.split("?")[0]}, waiting ${Math.round(ms / 1000)}s`);
     await sleep(ms);
   }
+}
+
+const gh = (path) => request(path);
+
+/** A GraphQL query. A repo that no longer exists comes back as null next to an error, so only a missing data is fatal. */
+async function graphql(query) {
+  const res = await request("graphql", { method: "POST", body: JSON.stringify({ query }) });
+  if (!res.data) throw new Error(`GitHub graphql: ${JSON.stringify(res.errors)}`);
+  return res.data;
+}
+
+// Stock READMEs from project generators are the same in unrelated repos, so they can't show that one is a copy.
+const STOCK = /bootstrapped with \[?`?create-|bun init|this template provides a minimal setup|getting started with create react app/i;
+
+/** A README's fingerprint, or null when it is too short or a generator's stock text to tell projects apart. */
+export function fingerprint(readme) {
+  const text = (readme ?? "").toLowerCase().replace(/\s+/g, " ").trim();
+  if (text.length < 1500 || STOCK.test(text)) return null;
+  return createHash("sha256").update(text).digest("hex");
+}
+
+/**
+ * Where each listed repo lives now: entry id -> { id, repo, fingerprint }, or null when the repo is gone.
+ * GitHub resolves an old path to the repo's current one, so a renamed or transferred repo keeps matching its entry.
+ */
+export async function lookUp(listed) {
+  const found = new Map();
+  for (let i = 0; i < listed.length; i += 40) {
+    const chunk = listed.slice(i, i + 40);
+    const fields = chunk.map((p, j) => {
+      const [owner, name] = String(p.repo).split("/");
+      return `r${j}: repository(owner: ${JSON.stringify(owner)}, name: ${JSON.stringify(name)}) {
+        databaseId nameWithOwner
+        a: object(expression: "HEAD:README.md") { ... on Blob { text } }
+        b: object(expression: "HEAD:readme.md") { ... on Blob { text } }
+      }`;
+    });
+    const data = await graphql(`query { ${fields.join("\n")} }`);
+    chunk.forEach((p, j) => {
+      const r = data[`r${j}`];
+      found.set(p.id, r && { id: r.databaseId, repo: r.nameWithOwner, fingerprint: fingerprint(r.a?.text ?? r.b?.text) });
+    });
+  }
+  return found;
+}
+
+const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/** Points an entry at its repo's new path: the repo line, a url that was the old repo page, and an author that was the old owner. */
+export function followRename(text, id, from, to) {
+  const [oldOwner] = from.split("/");
+  const [newOwner] = to.split("/");
+  return text
+    .split(/^(?=- id: )/m)
+    .map((block) => {
+      if (!block.startsWith(`- id: ${id}\n`)) return block;
+      let b = block.replace(new RegExp(`^  repo: ${escape(from)}$`, "mi"), `  repo: ${to}`);
+      b = b.replace(new RegExp(`^  url: https://github\\.com/${escape(from)}/?$`, "mi"), `  url: https://github.com/${to}`);
+      if (oldOwner.toLowerCase() !== newOwner.toLowerCase()) b = b.replace(new RegExp(`^  author: "@${escape(oldOwner)}"$`, "mi"), `  author: "@${newOwner}"`);
+      return b;
+    })
+    .join("");
 }
 
 async function raw(repo, path) {
@@ -135,7 +202,28 @@ async function main() {
   const categories = parseList(readFileSync(join(ROOT, "data/categories.yaml"), "utf8"), "data/categories.yaml");
   const contributing = readFileSync(join(ROOT, "CONTRIBUTING.md"), "utf8").split("## What gets in")[1]?.split("## Taking an entry off")[0]?.trim() ?? "";
   const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : { graded: {} };
-  const known = new Set(listed.map((p) => String(p.repo).toLowerCase()));
+
+  // Where each listed repo lives now. An entry whose repo moved is pointed at the new path; one whose repo is gone
+  // is left for a maintainer, who takes it off the list.
+  const now = await lookUp(listed);
+  let text = readFileSync(PROJECTS, "utf8");
+  const upkeep = [];
+  for (const p of listed) {
+    const r = now.get(p.id);
+    if (!r) upkeep.push(`- **${p.id}**: ${p.repo} no longer exists or is private. Check it, then take the entry off the list.`);
+    else if (r.repo.toLowerCase() !== String(p.repo).toLowerCase()) {
+      text = followRename(text, p.id, p.repo, r.repo);
+      upkeep.push(`- **${p.id}**: ${p.repo} moved to ${r.repo}, so the entry now points there.`);
+    }
+  }
+  const listedIds = new Map([...now].filter(([, r]) => r).map(([id, r]) => [r.id, id]));
+  // README fingerprint -> what has it: a re-upload of a listed project matches word for word.
+  const prints = new Map(
+    listed.filter((p) => now.get(p.id)?.fingerprint).map((p) => [now.get(p.id).fingerprint, { label: `listed entry ${p.id} (${now.get(p.id).repo})`, created: p.created }]),
+  );
+  const notes = new Map();
+
+  const known = new Set([...listed.map((p) => String(p.repo).toLowerCase()), ...[...now.values()].filter(Boolean).map((r) => r.repo.toLowerCase())]);
   const recent = (repo) => {
     const g = state.graded[repo.toLowerCase()];
     // Accepted and held repos are never proposed again; a rejection is looked at again after 60 days.
@@ -148,6 +236,10 @@ async function main() {
   const candidates = [];
   for (const c of hits) {
     const meta = await gh(`repos/${c.repo}`);
+    if (listedIds.has(meta.id)) {
+      console.log(`listed   ${c.repo}: already on the list as ${listedIds.get(meta.id)}`);
+      continue;
+    }
     if (meta.fork || meta.archived || meta.private) {
       state.graded[c.repo.toLowerCase()] = { verdict: "skipped", reason: meta.fork ? "fork" : meta.archived ? "archived" : "private", date: TODAY };
       continue;
@@ -162,6 +254,18 @@ async function main() {
   const added = [];
   for (const c of batch) {
     const [readme, pkg] = await Promise.all([raw(c.repo, "README.md"), raw(c.repo, "package.json")]);
+    const print = fingerprint(readme);
+    const twin = print && prints.get(print);
+    if (twin) {
+      if (Date.parse(c.meta.created_at) >= Date.parse(twin.created)) {
+        // The newer of two identical READMEs is the copy: no need to ask Claude.
+        state.graded[c.repo.toLowerCase()] = { verdict: "rejected", reason: `Copy of ${twin.label}: same README, created later.`, date: TODAY };
+        console.log(`rejected ${c.repo}: ${state.graded[c.repo.toLowerCase()].reason}`);
+        continue;
+      }
+      // This one is older, so the entry already listed may be the copy. Grade it as usual and tell the reviewer.
+      notes.set(c.repo, `Same README as ${twin.label}, which was created later and may be a copy of this one. Keep the original.`);
+    }
     let parsed = null;
     try {
       const res = await client.messages.parse({
@@ -213,20 +317,22 @@ async function main() {
     const verdict = !parsed.accept ? "rejected" : problems.length ? "invalid" : "accepted";
     state.graded[c.repo.toLowerCase()] = { verdict, reason: problems.length ? problems.join("; ") : parsed.reason, date: TODAY };
     console.log(`${verdict.padEnd(8)} ${c.repo}: ${state.graded[c.repo.toLowerCase()].reason}`);
-    if (verdict === "accepted") added.push(entry);
+    if (verdict === "accepted") {
+      added.push(entry);
+      if (print) prints.set(print, { label: `${c.repo} (drafted in this sweep)`, created: entry.created });
+    }
   }
 
   if (DRY) {
+    console.log([...upkeep, ...[...notes].map(([repo, note]) => `${repo}: ${note}`)].join("\n"));
     console.log(JSON.stringify(added, null, 2));
     return;
   }
-  if (added.length) {
-    const yaml = added.map(toYaml).join("\n\n");
-    writeFileSync(PROJECTS, `${readFileSync(PROJECTS, "utf8").trimEnd()}\n\n${yaml}\n`);
-  }
+  if (added.length) text = `${text.trimEnd()}\n\n${added.map(toYaml).join("\n\n")}\n`;
+  writeFileSync(PROJECTS, text);
   writeFileSync(STATE, `${JSON.stringify(state, null, 2)}\n`);
-  writeFileSync(join(ROOT, "sweep-summary.md"), summary(added, state));
-  console.log(`${added.length} entries drafted`);
+  writeFileSync(join(ROOT, "sweep-summary.md"), summary(added, state, upkeep, notes));
+  console.log(`${added.length} entries drafted, ${upkeep.length} listed entries need care`);
 }
 
 function scalar(v) {
@@ -240,14 +346,19 @@ function toYaml(e) {
   return Object.entries(e).map(([k, v], i) => `${i ? "  " : "- "}${k}: ${scalar(v)}`).join("\n");
 }
 
-function summary(added, state) {
+function summary(added, state, upkeep = [], notes = new Map()) {
   const today = Object.entries(state.graded).filter(([, g]) => g.date === TODAY);
   const lines = [`Sweep on ${TODAY}: ${added.length} drafted, ${today.length - added.length} not.`, ""];
-  for (const e of added) lines.push(`- [ ] **${e.name}** (${e.repo}): ${e.description} Evidence: ${e.evidence}`);
+  for (const e of added) {
+    const note = notes.get(e.repo);
+    lines.push(`- [ ] **${e.name}** (${e.repo}): ${e.description} Evidence: ${e.evidence}${note ? ` **Check:** ${note}` : ""}`);
+  }
+  if (upkeep.length) lines.push("", "## Listed entries", "", ...upkeep);
   const out = today.filter(([, g]) => g.verdict !== "accepted");
   if (out.length) lines.push("", "<details><summary>Not added</summary>", "", ...out.map(([r, g]) => `- ${r}: ${g.verdict}, ${g.reason}`), "", "</details>");
   lines.push("", "Every entry is `verified: false`. Open each link, check the evidence, then set `verified: true` and merge.");
   return `${lines.join("\n")}\n`;
 }
 
-await main();
+// Run only as a script, so the helpers above can be imported and tried on their own.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
