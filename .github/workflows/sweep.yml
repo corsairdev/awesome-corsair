@@ -80,8 +80,9 @@ jobs:
           fi
           git commit -m "sweep: $(date -u +%F)"
           git push --force-with-lease origin sweep/next
-          # Only entries make a pull request worth opening; a run that only rejected repos just keeps its record.
-          if git diff --quiet origin/main -- data/projects.yaml; then
+          # Only entries, or a listed entry whose repo moved or is gone, make a pull request worth opening; a run that
+          # only rejected repos just keeps its record.
+          if git diff --quiet origin/main -- data/projects.yaml && ! grep -q '^## Listed entries' sweep-summary.md; then
             echo "No new entries, the grading record is saved on sweep/next."
             exit 0
           fi

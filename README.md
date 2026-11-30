@@ -10,14 +10,14 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-82-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-45-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-81-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-45-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
 <div align="center">
 
 <table>
-  <tr><td><a href="#email-and-calendar">Email and calendar</a> <sub>66</sub></td><td><a href="#workspaces">Workspaces</a> <sub>6</sub></td><td><a href="#team-automation">Team automation</a> <sub>2</sub></td></tr>
+  <tr><td><a href="#email-and-calendar">Email and calendar</a> <sub>65</sub></td><td><a href="#workspaces">Workspaces</a> <sub>6</sub></td><td><a href="#team-automation">Team automation</a> <sub>2</sub></td></tr>
   <tr><td><a href="#apps-for-one-industry">Apps for one industry</a> <sub>5</sub></td><td><a href="#research">Research</a> <sub>1</sub></td><td><a href="#agent-platforms">Agent platforms</a> <sub>1</sub></td></tr>
   <tr><td><a href="#write-ups">Write-ups</a> <sub>1</sub></td></tr>
 </table>
@@ -56,7 +56,6 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 - [Mailformee](https://mailformee-web.vercel.app) - An AI email assistant with a web dashboard and Chrome extension that drafts emails, replies and follow ups in your style and sends them through Gmail. ([Source Code](https://github.com/aizen2006/mailformee)) `hosted` `TypeScript` `uses gmail`
 - [MailPilot](https://github.com/omkarg419/MailPilot) - Wraps Gmail and Google Calendar in mail, calendar and agent workspaces where you search mail, draft emails and book meetings in plain language. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
 - [MailPoint](https://mailpoint.piyushdev.online) - Turns one request into a coordinated Gmail and Google Calendar workflow, such as scheduling a meeting and sending the confirmation. ([Source Code](https://github.com/Piyushkumar-20/MailPoint)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
-- [Mailroid](https://github.com/Shriyansh10/mailroid) - Prioritizes email, writes executive briefings and runs natural-language actions across Gmail and Google Calendar. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
 - [MailyFlow](https://mailyflow.in) - Email and calendar client on Gmail and Google Calendar with AI priority sorting, summaries, reply drafts and a chat assistant. ([Source Code](https://github.com/PallabDev/MailyFlow-an-ai-first-email-client)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Marilume](https://www.marilume.xyz) - A Superhuman-inspired email and calendar workspace with an AI assistant, built on Corsair Gmail and Calendar plugins. ([Source Code](https://github.com/shweta-nigam/marilume)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Meridian](https://meridian.parthmunjal.in) - An email and calendar client with an agent chat, voice commands and a morning digest, built on the Vercel AI SDK and Corsair. ([Source Code](https://github.com/parthmunjal07/meridian)) `hosted` `TypeScript` `uses gmail, googlecalendar`

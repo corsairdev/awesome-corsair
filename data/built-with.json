@@ -960,34 +960,6 @@
       }
     },
     {
-      "id": "mailroid",
-      "name": "Mailroid",
-      "url": "https://github.com/Shriyansh10/mailroid",
-      "repo": "Shriyansh10/mailroid",
-      "author": "@Shriyansh10",
-      "category": "email-calendar",
-      "kind": [
-        "oss"
-      ],
-      "lang": [
-        "TypeScript"
-      ],
-      "corsair": [
-        "gmail",
-        "googlecalendar"
-      ],
-      "description": "Prioritizes email, writes executive briefings and runs natural-language actions across Gmail and Google Calendar.",
-      "event": "ChaiCode cohort",
-      "hosted": false,
-      "added": "2026-11-20",
-      "verified": true,
-      "image": {
-        "path": "data/shots/mailroid.png",
-        "width": 1200,
-        "height": 600
-      }
-    },
-    {
       "id": "marilume",
       "name": "Marilume",
       "url": "https://www.marilume.xyz",
