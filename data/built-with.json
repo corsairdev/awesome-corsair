@@ -1829,7 +1829,11 @@
       "hosted": true,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/novus-mail.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "manish-dev38-tsunagu",
@@ -1853,7 +1857,11 @@
       "hosted": false,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/manish-dev38-tsunagu.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "undone-site",
@@ -1878,7 +1886,11 @@
       "hosted": true,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/undone-site.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "personal-ai-dashboard",
@@ -1904,7 +1916,11 @@
       "hosted": true,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/personal-ai-dashboard.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "noctra",
@@ -1929,7 +1945,11 @@
       "hosted": false,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/noctra.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "noclickmail",
@@ -1954,7 +1974,11 @@
       "hosted": true,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/noclickmail.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "camail",
@@ -1979,7 +2003,11 @@
       "hosted": true,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/camail.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "care360-app",
@@ -2002,7 +2030,11 @@
       "hosted": false,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/care360-app.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "thetejascodes-meridian",
@@ -2026,7 +2058,11 @@
       "hosted": false,
       "added": "2026-11-22",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/thetejascodes-meridian.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "reposcout",
@@ -2049,7 +2085,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/reposcout.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "github-analyser",
@@ -2073,7 +2113,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/github-analyser.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "saydo",
@@ -2098,7 +2142,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/saydo.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "super",
@@ -2124,7 +2172,11 @@
       "hosted": true,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/super.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "ciel",
@@ -2149,7 +2201,11 @@
       "hosted": true,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/ciel.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "betterspace",
@@ -2173,7 +2229,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/betterspace.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "orbit-command-inbox",
@@ -2201,7 +2261,11 @@
       "hosted": true,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/orbit-command-inbox.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "unigent",
@@ -2225,7 +2289,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/unigent.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "mailyflow-an-ai-first-email-client",
@@ -2251,7 +2319,11 @@
       "hosted": true,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/mailyflow-an-ai-first-email-client.jpg",
+        "width": 1280,
+        "height": 800
+      }
     },
     {
       "id": "slotnest",
@@ -2276,7 +2348,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/slotnest.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "cruxsee",
@@ -2300,7 +2376,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/cruxsee.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "spamurai",
@@ -2324,7 +2404,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/spamurai.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "pulse",
@@ -2349,7 +2433,11 @@
       "hosted": false,
       "added": "2026-11-25",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/pulse.png",
+        "width": 1200,
+        "height": 600
+      }
     },
     {
       "id": "mailformee",
@@ -2373,7 +2461,11 @@
       "hosted": true,
       "added": "2026-11-28",
       "verified": true,
-      "image": null
+      "image": {
+        "path": "data/shots/mailformee.jpg",
+        "width": 1280,
+        "height": 800
+      }
     }
   ]
 }
