@@ -496,22 +496,6 @@
   added: 2026-11-20
   verified: true
 
-- id: mailroid
-  name: Mailroid
-  url: https://github.com/Shriyansh10/mailroid
-  repo: Shriyansh10/mailroid
-  author: "@Shriyansh10"
-  category: email-calendar
-  event: ChaiCode cohort
-  kind: [oss]
-  lang: [ts]
-  corsair: [gmail, googlecalendar]
-  evidence: packages/corsair/package.json has corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar; createCorsair in packages/corsair/src/corsair.ts
-  description: Prioritizes email, writes executive briefings and runs natural-language actions across Gmail and Google Calendar.
-  created: 2026-06-11
-  added: 2026-11-20
-  verified: true
-
 - id: marilume
   name: Marilume
   url: https://www.marilume.xyz
