@@ -251,9 +251,9 @@
       "date": "2026-11-22"
     },
     "nousresearch/hermes-agent": {
-      "verdict": "accepted",
-      "reason": "Hermes Agent is an independent agent platform by Nous Research that ships a plugin catalog entry pointing at the Corsair MCP server (mcp.corsair.dev) in plugin-catalog/corsair.yaml.",
-      "date": "2026-11-25"
+      "verdict": "held",
+      "reason": "The Corsair entry in plugin-catalog/corsair.yaml was added by the Corsair team (PranayHaldiya, fac122c95), so it is not outside work.",
+      "date": "2026-11-30"
     },
     "thor726/thor-agent": {
       "verdict": "rejected",
@@ -277,7 +277,7 @@
     },
     "dhruvvsood/tsunagu": {
       "verdict": "accepted",
-      "reason": "An independent, substantial Gmail and Google Calendar agent app that depends on corsair, @corsair-dev/gmail, @corsair-dev/googlecalendar and @corsair-dev/mcp and creates its Corsair instance in db/index.ts.",
+      "reason": "Listed as tsunagu: the owner renamed DhruvSood05 to dhruvvsood.",
       "date": "2026-11-25"
     },
     "divakardsp/negev": {
@@ -312,7 +312,7 @@
     },
     "mayank-saraswal/jacksparrow": {
       "verdict": "accepted",
-      "reason": "An independent Next.js app that depends on corsair and seventeen @corsair-dev plugins to power a unified inbox and workspace with an AI assistant.",
+      "reason": "Listed as hedwigs, which pointed at a copy (gourav-swami/sparrow-) until 2026-11-30.",
       "date": "2026-11-25"
     },
     "shivamyadav25/super": {
@@ -474,6 +474,11 @@
       "verdict": "rejected",
       "reason": "This is a p5.js space game where createCorsair is a sprite factory for a Corsair ship, not a use of the Corsair integration layer, and it has no corsair dependency, imports or MCP URL.",
       "date": "2026-11-28"
+    },
+    "gourav-swami/sparrow-": {
+      "verdict": "held",
+      "reason": "One-commit copy of Mayank-saraswal/jacksparrow (same README and package.json); the original is listed as hedwigs.",
+      "date": "2026-11-30"
     }
   }
 }

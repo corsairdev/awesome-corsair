@@ -130,9 +130,9 @@
     {
       "id": "tsunagu",
       "name": "Tsunagu",
-      "url": "https://github.com/DhruvSood05/tsunagu",
-      "repo": "DhruvSood05/tsunagu",
-      "author": "@DhruvSood05",
+      "url": "https://github.com/dhruvvsood/tsunagu",
+      "repo": "dhruvvsood/tsunagu",
+      "author": "@dhruvvsood",
       "category": "email-calendar",
       "kind": [
         "oss"
@@ -1524,9 +1524,9 @@
     {
       "id": "hedwigs",
       "name": "Hedwigs",
-      "url": "https://github.com/gourav-swami/sparrow-",
-      "repo": "gourav-swami/sparrow-",
-      "author": "@gourav-swami",
+      "url": "https://github.com/Mayank-saraswal/jacksparrow",
+      "repo": "Mayank-saraswal/jacksparrow",
+      "author": "@Mayank-saraswal",
       "category": "productivity",
       "kind": [
         "oss"
@@ -1828,7 +1828,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1852,7 +1852,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1877,7 +1877,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1903,7 +1903,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1928,7 +1928,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1953,7 +1953,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -1978,7 +1978,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2001,7 +2001,7 @@
       "event": "Hack & Build 2026",
       "hosted": false,
       "added": "2026-11-22",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2022,60 +2022,10 @@
         "googlecalendar"
       ],
       "description": "Gmail and Google Calendar client for searching, drafting and sending mail and creating events, with webhooks syncing a local Postgres cache.",
-      "event": "Corsair Hackathon",
+      "event": "ChaiCode cohort",
       "hosted": false,
       "added": "2026-11-22",
-      "verified": false,
-      "image": null
-    },
-    {
-      "id": "hermes-agent",
-      "name": "Hermes Agent",
-      "url": "https://hermes-agent.nousresearch.com",
-      "repo": "NousResearch/hermes-agent",
-      "author": "@NousResearch",
-      "category": "framework-integrations",
-      "kind": [
-        "oss"
-      ],
-      "lang": [
-        "Python",
-        "TypeScript"
-      ],
-      "corsair": [
-        "mcp"
-      ],
-      "description": "Self-improving AI agent with memory, skills, cron jobs and a messaging gateway, with Corsair available as an MCP plugin in its catalog.",
-      "event": "",
-      "hosted": false,
-      "added": "2026-11-25",
-      "verified": false,
-      "image": null
-    },
-    {
-      "id": "dhruvvsood-tsunagu",
-      "name": "Tsunagu",
-      "url": "https://www.tsunagu.in",
-      "repo": "dhruvvsood/tsunagu",
-      "author": "@dhruvvsood",
-      "category": "email-calendar",
-      "kind": [
-        "hosted",
-        "oss"
-      ],
-      "lang": [
-        "TypeScript"
-      ],
-      "corsair": [
-        "gmail",
-        "googlecalendar",
-        "mcp"
-      ],
-      "description": "Gmail and Google Calendar workspace with an AI agent that drafts replies and proposes events, sending nothing until you approve.",
-      "event": "",
-      "hosted": true,
-      "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2098,7 +2048,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2122,7 +2072,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2147,47 +2097,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
-      "image": null
-    },
-    {
-      "id": "jacksparrow",
-      "name": "Hedwigs",
-      "url": "https://www.hedwigs.site/",
-      "repo": "Mayank-saraswal/jacksparrow",
-      "author": "@Mayank-saraswal",
-      "category": "productivity",
-      "kind": [
-        "hosted",
-        "oss"
-      ],
-      "lang": [
-        "TypeScript"
-      ],
-      "corsair": [
-        "gmail",
-        "outlook",
-        "googlecalendar",
-        "slack",
-        "jira",
-        "linear",
-        "hubspot",
-        "notion",
-        "zoom",
-        "teams",
-        "zendesk",
-        "intercom",
-        "calendly",
-        "cal",
-        "todoist",
-        "asana",
-        "fireflies"
-      ],
-      "description": "An AI inbox and workspace that triages Gmail and Outlook mail, drafts replies, schedules events and links tools like Jira, Slack and HubSpot.",
-      "event": "Corsair x Chaicode Hackathon",
-      "hosted": true,
-      "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2213,7 +2123,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2238,7 +2148,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2262,7 +2172,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2290,18 +2200,17 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
       "id": "unigent",
       "name": "Unigent",
-      "url": "https://unigent.in",
+      "url": "https://github.com/shyamhz/unigent",
       "repo": "shyamhz/unigent",
       "author": "@shyamhz",
       "category": "email-calendar",
       "kind": [
-        "hosted",
         "oss"
       ],
       "lang": [
@@ -2313,9 +2222,9 @@
       ],
       "description": "A keyboard-first dashboard where an AI agent triages Gmail, drafts and sends email, and schedules Google Calendar events from natural language commands.",
       "event": "",
-      "hosted": true,
+      "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2341,7 +2250,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2366,7 +2275,7 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2390,18 +2299,17 @@
       "event": "",
       "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
-      "id": "corsair-hackathon",
+      "id": "spamurai",
       "name": "Spamurai",
-      "url": "https://spamurai-black.vercel.app",
+      "url": "https://github.com/Kunalmadoliya/corsair-hackathon",
       "repo": "Kunalmadoliya/corsair-hackathon",
       "author": "@Kunalmadoliya",
       "category": "email-calendar",
       "kind": [
-        "hosted",
         "oss"
       ],
       "lang": [
@@ -2412,21 +2320,20 @@
         "googlecalendar"
       ],
       "description": "An AI workspace that connects Gmail and Google Calendar to read, search and send email and manage events through natural language.",
-      "event": "Corsair hackathon",
-      "hosted": true,
+      "event": "ChaiCode cohort",
+      "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
       "id": "pulse",
       "name": "Pulse",
-      "url": "https://pulse-three-zeta.vercel.app",
+      "url": "https://github.com/Pratik4230/Pulse",
       "repo": "Pratik4230/Pulse",
       "author": "@Pratik4230",
       "category": "email-calendar",
       "kind": [
-        "hosted",
         "oss"
       ],
       "lang": [
@@ -2438,10 +2345,10 @@
         "mcp"
       ],
       "description": "Keyboard-first Gmail and Google Calendar client with an AI chat that drafts replies and schedules meetings through Corsair MCP.",
-      "event": "ChaiCode × Corsair Builder Mode On Hackathon",
-      "hosted": true,
+      "event": "ChaiCode cohort",
+      "hosted": false,
       "added": "2026-11-25",
-      "verified": false,
+      "verified": true,
       "image": null
     },
     {
@@ -2465,7 +2372,7 @@
       "event": "",
       "hosted": true,
       "added": "2026-11-28",
-      "verified": false,
+      "verified": true,
       "image": null
     }
   ]

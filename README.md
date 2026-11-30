@@ -10,15 +10,15 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-85-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-50-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-82-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-45-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
 <div align="center">
 
 <table>
-  <tr><td><a href="#email-and-calendar">Email and calendar</a> <sub>67</sub></td><td><a href="#workspaces">Workspaces</a> <sub>7</sub></td><td><a href="#team-automation">Team automation</a> <sub>2</sub></td></tr>
-  <tr><td><a href="#apps-for-one-industry">Apps for one industry</a> <sub>5</sub></td><td><a href="#research">Research</a> <sub>1</sub></td><td><a href="#agent-platforms">Agent platforms</a> <sub>2</sub></td></tr>
+  <tr><td><a href="#email-and-calendar">Email and calendar</a> <sub>66</sub></td><td><a href="#workspaces">Workspaces</a> <sub>6</sub></td><td><a href="#team-automation">Team automation</a> <sub>2</sub></td></tr>
+  <tr><td><a href="#apps-for-one-industry">Apps for one industry</a> <sub>5</sub></td><td><a href="#research">Research</a> <sub>1</sub></td><td><a href="#agent-platforms">Agent platforms</a> <sub>1</sub></td></tr>
   <tr><td><a href="#write-ups">Write-ups</a> <sub>1</sub></td></tr>
 </table>
 
@@ -60,7 +60,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 - [MailyFlow](https://mailyflow.in) - Email and calendar client on Gmail and Google Calendar with AI priority sorting, summaries, reply drafts and a chat assistant. ([Source Code](https://github.com/PallabDev/MailyFlow-an-ai-first-email-client)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Marilume](https://www.marilume.xyz) - A Superhuman-inspired email and calendar workspace with an AI assistant, built on Corsair Gmail and Calendar plugins. ([Source Code](https://github.com/shweta-nigam/marilume)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Meridian](https://meridian.parthmunjal.in) - An email and calendar client with an agent chat, voice commands and a morning digest, built on the Vercel AI SDK and Corsair. ([Source Code](https://github.com/parthmunjal07/meridian)) `hosted` `TypeScript` `uses gmail, googlecalendar`
-- [Meridian](https://github.com/thetejascodes/Meridian) - Gmail and Google Calendar client for searching, drafting and sending mail and creating events, with webhooks syncing a local Postgres cache. `TypeScript` `uses gmail, googlecalendar` `Corsair Hackathon`
+- [Meridian](https://github.com/thetejascodes/Meridian) - Gmail and Google Calendar client for searching, drafting and sending mail and creating events, with webhooks syncing a local Postgres cache. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
 - [Modern Connect](https://modern-connect-mu.vercel.app) - A real-time dashboard that shows Gmail and Google Calendar side by side, using the Corsair SDK for the Google APIs. ([Source Code](https://github.com/thakurdivyanshugahlot/modern-connect)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Neurosync](https://theneurosync.in) - A personal AI operator that summarizes threads, drafts replies and schedules Google Calendar events through a chat agent. ([Source Code](https://github.com/sharmadipalidev/neurosync)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [NeutronMail](https://neutron-mail.vercel.app) - Rebuilds the NormalHuman keyboard-first email client on Corsair for Gmail and Calendar, with a demo mailbox until live credentials are set. ([Source Code](https://github.com/ANAMASGARD/NeutronMail)) `hosted` `TypeScript` `uses gmail, googlecalendar`
@@ -72,24 +72,23 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 - [Orbit](https://github.com/rayvishal024/orbit) - Brings Gmail, Google Calendar and an AI assistant into one workspace for reading mail, managing meetings and scheduling events. `TypeScript` `uses gmail, googlecalendar`
 - [Orion](https://orion.arnabsamanta.in/) - An AI assistant for Gmail and Google Calendar that syncs mail and events, summarizes threads, drafts replies and schedules meetings. ([Source Code](https://github.com/learner-enthusiast/NoClickMail)) `hosted` `TypeScript` `uses gmail, googlecalendar`
 - [Personal AI Dashboard](https://personal-ai-dashboard-eight.vercel.app) - A multi-user dashboard for Gmail, Google Calendar and Google Meet with an assistant that drafts emails and schedules meetings for you to confirm. ([Source Code](https://github.com/Arsh-Coding/Personal-Ai-Dashboard)) `hosted` `TypeScript` `uses gmail, googlecalendar, googlemeet`
-- [Pulse](https://pulse-three-zeta.vercel.app) - Keyboard-first Gmail and Google Calendar client with an AI chat that drafts replies and schedules meetings through Corsair MCP. ([Source Code](https://github.com/Pratik4230/Pulse)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp` `ChaiCode × Corsair Builder Mode On Hackathon`
+- [Pulse](https://github.com/Pratik4230/Pulse) - Keyboard-first Gmail and Google Calendar client with an AI chat that drafts replies and schedules meetings through Corsair MCP. `TypeScript` `uses gmail, googlecalendar, mcp` `ChaiCode cohort`
 - [Relay](https://relay-lemon-tau.vercel.app) - A console for email triage and scheduling that keeps Gmail and Calendar calls server-side and holds every write until you approve it. ([Source Code](https://github.com/Devx2107/relay)) `hosted` `TypeScript` `uses gmail, googlecalendar`
 - [Relay](https://relay.bhavaynagpal.com) - Combines Gmail and Google Calendar with a chat agent that drafts emails and books events after you approve them. ([Source Code](https://github.com/bhavay098/relay)) `hosted` `JavaScript` `uses gmail, googlecalendar`
 - [Relay](https://github.com/kashyav367/relay) - An executive assistant for Gmail and Google Calendar that summarizes unread mail, drafts replies and prepares daily briefings. `TypeScript` `uses gmail, googlecalendar`
 - [SayDo](https://github.com/paramveer-cyber/SayDo) - Gmail and Google Calendar assistant with a Gemini agent that triages mail, manages events and runs background Inngest workflows. `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Second Brain](https://secondbrain.sameerbhagtani.dev) - A chat workspace built with Clerk, Corsair and OpenAI Agents that connects to Gmail and Google Calendar. ([Source Code](https://github.com/sameerbhagtani/second-brain)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [SlotNest](https://github.com/Rithb898/slotnest) - Next.js workspace for Gmail and Google Calendar triage, replies and scheduling, with approval steps before any outbound action. `TypeScript` `uses gmail, googlecalendar, mcp`
-- [Spamurai](https://spamurai-black.vercel.app) - An AI workspace that connects Gmail and Google Calendar to read, search and send email and manage events through natural language. ([Source Code](https://github.com/Kunalmadoliya/corsair-hackathon)) `hosted` `TypeScript` `uses gmail, googlecalendar` `Corsair hackathon`
+- [Spamurai](https://github.com/Kunalmadoliya/corsair-hackathon) - An AI workspace that connects Gmail and Google Calendar to read, search and send email and manage events through natural language. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
 - [Super](https://supamail-five.vercel.app) - Gmail and Google Calendar client with an AI chat agent, LLM email prioritisation, semantic search and real-time sync. ([Source Code](https://github.com/SHIVAMYADAV25/super)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [SuperAlien](https://superalein.lalitgurjar.in) - Adds triage, summaries and agent actions on top of Gmail and Google Calendar, built as a modular Next.js app on Corsair connectors. ([Source Code](https://github.com/lalit999999/super-alien)) `hosted` `TypeScript` `uses gmail, googlecalendar`
 - [SuperEA](https://www.superea.app) - An executive assistant that reacts to Gmail and Calendar webhooks and lets you approve or revise drafts from a dashboard or Telegram. ([Source Code](https://github.com/SChakraborty04/projectSEA)) `hosted` `TypeScript` `uses gmail, googlecalendar, telegram +1`
 - [Tacta Workspace](https://orbit-command-inbox.vercel.app) - An AI inbox and calendar workspace for Gmail and Google Calendar with email triage, scheduling, command shortcuts and a chat agent. ([Source Code](https://github.com/Subhrangsu90/orbit-command-inbox)) `hosted` `TypeScript` `uses gmail, googlecalendar, github +2`
 - [Thread](https://ashutech.me) - A Gmail and Google Calendar client with AI triage, plain-language scheduling and an assistant that drafts replies and creates events. ([Source Code](https://github.com/AlgoArtist06/Thread)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
-- [Tsunagu](https://github.com/DhruvSood05/tsunagu) - Turns one natural-language command into Gmail and Google Calendar actions, such as sending an email and scheduling the meeting together. `TypeScript` `uses gmail, googlecalendar, mcp`
+- [Tsunagu](https://github.com/dhruvvsood/tsunagu) - Turns one natural-language command into Gmail and Google Calendar actions, such as sending an email and scheduling the meeting together. `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Tsunagu](https://github.com/Manish-dev38/tsunagu) - Chat based Gmail and Google Calendar assistant that asks for approval before writes and also offers direct inbox and calendar views. `TypeScript` `uses gmail, googlecalendar`
-- [Tsunagu](https://www.tsunagu.in) - Gmail and Google Calendar workspace with an AI agent that drafts replies and proposes events, sending nothing until you approve. ([Source Code](https://github.com/dhruvvsood/tsunagu)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Underpin](https://github.com/maheshshm19/horizon_two) - An AI workspace for Gmail and Calendar with vector search, an activity feed and rule-based suggestions on top of Corsair plugins. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
-- [Unigent](https://unigent.in) - A keyboard-first dashboard where an AI agent triages Gmail, drafts and sends email, and schedules Google Calendar events from natural language commands. ([Source Code](https://github.com/shyamhz/unigent)) `hosted` `TypeScript` `uses gmail, googlecalendar`
+- [Unigent](https://github.com/shyamhz/unigent) - A keyboard-first dashboard where an AI agent triages Gmail, drafts and sends email, and schedules Google Calendar events from natural language commands. `TypeScript` `uses gmail, googlecalendar`
 - [Valora](https://www.valorahq.in) - Merges Gmail, Google Calendar and an AI agent into one workspace, with a long write-up of how it uses the Corsair SDK. ([Source Code](https://github.com/ashaafkhan/valora)) `hosted` `TypeScript` `uses gmail, googlecalendar, github`
 - [Voyage](https://github.com/Atishay-j-a-in/voyage_post) - A multi-tenant workspace that syncs Gmail and Calendar, embeds mail for semantic search and lets you act on both through chat. `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Yugati](https://www.yugati.in) - Manages Gmail and Google Calendar through an OpenAI Agents SDK chat or a manual interface, with an admin panel for usage and costs. ([Source Code](https://github.com/srvjha/yugati)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
@@ -103,8 +102,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 <sub>One place for three or more apps, such as mail, calendar, Slack, GitHub and Drive.</sub>
 
 - [Butlr](https://github.com/Samrat880/Butlr) - A Gmail, Calendar and GitHub assistant with a chat panel, a daily brief, confirmation before destructive actions and usage tiers. `TypeScript` `uses gmail, googlecalendar, github`
-- [Hedwigs](https://github.com/gourav-swami/sparrow-) - A shared inbox and AI chief of staff that scores email, drafts replies and schedules across Gmail, Outlook, Slack, Linear and other tools. `TypeScript` `uses gmail, googlecalendar, slack +14` `ChaiCode cohort`
-- [Hedwigs](https://www.hedwigs.site/) - An AI inbox and workspace that triages Gmail and Outlook mail, drafts replies, schedules events and links tools like Jira, Slack and HubSpot. ([Source Code](https://github.com/Mayank-saraswal/jacksparrow)) `hosted` `TypeScript` `uses gmail, outlook, googlecalendar +14` `Corsair x Chaicode Hackathon`
+- [Hedwigs](https://github.com/Mayank-saraswal/jacksparrow) - A shared inbox and AI chief of staff that scores email, drafts replies and schedules across Gmail, Outlook, Slack, Linear and other tools. `TypeScript` `uses gmail, googlecalendar, slack +14` `ChaiCode cohort`
 - [Momentum](https://momentum-hackathon-sr.vercel.app) - Pulls Gmail, Google Calendar, Slack and GitHub into one priority inbox and runs plain-language requests after you approve them. ([Source Code](https://github.com/saurabhravte/momentum)) `hosted` `TypeScript` `uses gmail, googlecalendar, github +2`
 - [Open Connect](https://github.com/anandxdj/open_connect) - A chat-first app where an agent acts on Gmail, Google Calendar, Slack and GitHub through Corsair, with approval before risky actions. `TypeScript` `uses gmail, googlecalendar, github +1` `ChaiCode cohort`
 - [Supereye](https://github.com/satyasootar/supereye) - One workspace that connects Gmail, Google Calendar, GitHub and Google Drive so you can act across them without switching tabs. `TypeScript` `uses gmail, googlecalendar, googledrive +2` `ChaiCode cohort`
@@ -146,7 +144,6 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 <sub>Platforms and frameworks that run Corsair as their integration layer.</sub>
 
 - [Avintra](https://github.com/aventisia/avintra) - An enterprise agent and workflow platform that runs Corsair as an internal sidecar for app actions and OAuth across 287 plugins. `TypeScript` `uses gmail, googlecalendar, github +284`
-- [Hermes Agent](https://hermes-agent.nousresearch.com) - Self-improving AI agent with memory, skills, cron jobs and a messaging gateway, with Corsair available as an MCP plugin in its catalog. ([Source Code](https://github.com/NousResearch/hermes-agent)) `Python` `TypeScript` `uses mcp`
 
 <sup>[back to top](#readme)</sup>
 
