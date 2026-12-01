@@ -479,6 +479,21 @@
       "verdict": "held",
       "reason": "One-commit copy of Mayank-saraswal/jacksparrow (same README and package.json); the original is listed as hedwigs.",
       "date": "2026-11-30"
+    },
+    "usa-reddragon/talaria-agent": {
+      "verdict": "rejected",
+      "reason": "It is a self-described fork of Hermes Agent, and the only Corsair trace is an MCP URL in a plugin catalog entry, so it fails the not-a-fork rule and Corsair is not its integration layer.",
+      "date": "2026-12-01"
+    },
+    "attentiondotnet/hermes-agent": {
+      "verdict": "rejected",
+      "reason": "This is a copy of NousResearch's Hermes Agent under another account (likely a fork or mirror), and Corsair appears only as one plugin catalog entry rather than as its integration layer.",
+      "date": "2026-12-01"
+    },
+    "umutnefes/hermes-agent": {
+      "verdict": "rejected",
+      "reason": "This is a copy of NousResearch's Hermes Agent (package.json points to the upstream repo), not an original project, and Corsair appears only as one entry in a plugin catalog file.",
+      "date": "2026-12-01"
     }
   }
 }
