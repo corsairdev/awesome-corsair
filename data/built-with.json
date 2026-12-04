@@ -1256,9 +1256,9 @@
     {
       "id": "underpin",
       "name": "Underpin",
-      "url": "https://github.com/maheshshm19/horizon_two",
-      "repo": "maheshshm19/horizon_two",
-      "author": "@maheshshm19",
+      "url": "https://github.com/maheshshm18/horizon_two",
+      "repo": "maheshshm18/horizon_two",
+      "author": "@maheshshm18",
       "category": "email-calendar",
       "kind": [
         "oss"
@@ -2438,6 +2438,30 @@
         "width": 1280,
         "height": 800
       }
+    },
+    {
+      "id": "mcbot",
+      "name": "McBot Studio",
+      "url": "https://mcbot.studio",
+      "repo": "CasperCrypto/mcbot",
+      "author": "@CasperCrypto",
+      "category": "framework-integrations",
+      "kind": [
+        "oss"
+      ],
+      "lang": [
+        "TypeScript",
+        "Python"
+      ],
+      "corsair": [
+        "mcp"
+      ],
+      "description": "Desktop app for drawing a team of AI agents as a graph and compiling it into a runnable Hermes Agent setup on your computer.",
+      "event": "",
+      "hosted": false,
+      "added": "2026-12-04",
+      "verified": false,
+      "image": null
     }
   ]
 }

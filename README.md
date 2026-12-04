@@ -10,7 +10,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 
 <div align="center">
 
-![projects](https://img.shields.io/badge/projects-81-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-45-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+![projects](https://img.shields.io/badge/projects-82-4a38f5?style=flat-square) ![live apps](https://img.shields.io/badge/live%20apps-45-4a38f5?style=flat-square) ![categories](https://img.shields.io/badge/categories-7-4a38f5?style=flat-square) [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 </div>
 
@@ -18,7 +18,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 
 <table>
   <tr><td><a href="#email-and-calendar">Email and calendar</a> <sub>65</sub></td><td><a href="#workspaces">Workspaces</a> <sub>6</sub></td><td><a href="#team-automation">Team automation</a> <sub>2</sub></td></tr>
-  <tr><td><a href="#apps-for-one-industry">Apps for one industry</a> <sub>5</sub></td><td><a href="#research">Research</a> <sub>1</sub></td><td><a href="#agent-platforms">Agent platforms</a> <sub>1</sub></td></tr>
+  <tr><td><a href="#apps-for-one-industry">Apps for one industry</a> <sub>5</sub></td><td><a href="#research">Research</a> <sub>1</sub></td><td><a href="#agent-platforms">Agent platforms</a> <sub>2</sub></td></tr>
   <tr><td><a href="#write-ups">Write-ups</a> <sub>1</sub></td></tr>
 </table>
 
@@ -86,7 +86,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 - [Thread](https://ashutech.me) - A Gmail and Google Calendar client with AI triage, plain-language scheduling and an assistant that drafts replies and creates events. ([Source Code](https://github.com/AlgoArtist06/Thread)) `hosted` `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Tsunagu](https://github.com/dhruvvsood/tsunagu) - Turns one natural-language command into Gmail and Google Calendar actions, such as sending an email and scheduling the meeting together. `TypeScript` `uses gmail, googlecalendar, mcp`
 - [Tsunagu](https://github.com/Manish-dev38/tsunagu) - Chat based Gmail and Google Calendar assistant that asks for approval before writes and also offers direct inbox and calendar views. `TypeScript` `uses gmail, googlecalendar`
-- [Underpin](https://github.com/maheshshm19/horizon_two) - An AI workspace for Gmail and Calendar with vector search, an activity feed and rule-based suggestions on top of Corsair plugins. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
+- [Underpin](https://github.com/maheshshm18/horizon_two) - An AI workspace for Gmail and Calendar with vector search, an activity feed and rule-based suggestions on top of Corsair plugins. `TypeScript` `uses gmail, googlecalendar` `ChaiCode cohort`
 - [Unigent](https://github.com/shyamhz/unigent) - A keyboard-first dashboard where an AI agent triages Gmail, drafts and sends email, and schedules Google Calendar events from natural language commands. `TypeScript` `uses gmail, googlecalendar`
 - [Valora](https://www.valorahq.in) - Merges Gmail, Google Calendar and an AI agent into one workspace, with a long write-up of how it uses the Corsair SDK. ([Source Code](https://github.com/ashaafkhan/valora)) `hosted` `TypeScript` `uses gmail, googlecalendar, github`
 - [Voyage](https://github.com/Atishay-j-a-in/voyage_post) - A multi-tenant workspace that syncs Gmail and Calendar, embeds mail for semantic search and lets you act on both through chat. `TypeScript` `uses gmail, googlecalendar, mcp`
@@ -143,6 +143,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 <sub>Platforms and frameworks that run Corsair as their integration layer.</sub>
 
 - [Avintra](https://github.com/aventisia/avintra) - An enterprise agent and workflow platform that runs Corsair as an internal sidecar for app actions and OAuth across 287 plugins. `TypeScript` `uses gmail, googlecalendar, github +284`
+- [McBot Studio](https://mcbot.studio) - Desktop app for drawing a team of AI agents as a graph and compiling it into a runnable Hermes Agent setup on your computer. ([Source Code](https://github.com/CasperCrypto/mcbot)) `TypeScript` `Python` `uses mcp`
 
 <sup>[back to top](#readme)</sup>
 

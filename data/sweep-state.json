@@ -494,6 +494,36 @@
       "verdict": "rejected",
       "reason": "This is a copy of NousResearch's Hermes Agent (package.json points to the upstream repo), not an original project, and Corsair appears only as one entry in a plugin catalog file.",
       "date": "2026-12-01"
+    },
+    "xinyuan-ai/xinyuan": {
+      "verdict": "rejected",
+      "reason": "This is a rebranded copy of NousResearch/hermes-agent where Corsair only appears as one of roughly 350 upstream community plugin catalog YAML files, so the project is not built on Corsair.",
+      "date": "2026-12-04"
+    },
+    "harsha-code-per/dev-marketplace": {
+      "verdict": "rejected",
+      "reason": "It is a nightly-built marketplace collection where Corsair appears only as one auto-generated MCP listing in a subfolder, not a project built on Corsair.",
+      "date": "2026-12-04"
+    },
+    "raycast/extensions": {
+      "verdict": "rejected",
+      "reason": "This is the Raycast extensions collection, where Corsair appears only in one subfolder (extensions/corsair), so the repo as a whole is not a Corsair project.",
+      "date": "2026-12-04"
+    },
+    "usefulsoftwareco/integrations": {
+      "verdict": "rejected",
+      "reason": "This is a general integration registry that only catalogs mcp.corsair.dev as one of thousands of domain entries in a data file, so it does not itself use Corsair.",
+      "date": "2026-12-04"
+    },
+    "caspercrypto/mcbot": {
+      "verdict": "accepted",
+      "reason": "An independent agent-harness desktop app whose plugin catalog ships a Corsair connector pointing at mcp.corsair.dev, visible in hermes/plugin-catalog/corsair.yaml.",
+      "date": "2026-12-04"
+    },
+    "keenanario/3d-generated-ai-evaluation": {
+      "verdict": "rejected",
+      "reason": "The only Corsair reference is a plugin catalog file inside an evaluation run artifact deep in a subfolder, with no README, no dependency, and no evidence of a real project built on Corsair.",
+      "date": "2026-12-04"
     }
   }
 }
