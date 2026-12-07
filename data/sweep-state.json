@@ -524,6 +524,21 @@
       "verdict": "rejected",
       "reason": "The only Corsair reference is a plugin catalog file inside an evaluation run artifact deep in a subfolder, with no README, no dependency, and no evidence of a real project built on Corsair.",
       "date": "2026-12-04"
+    },
+    "lexus2016/hermes-agent-evolution": {
+      "verdict": "rejected",
+      "reason": "This is an unchanged copy of Nous Research's Hermes Agent where Corsair appears only as one entry in a plugin catalog, not as a real project built on Corsair.",
+      "date": "2026-12-07"
+    },
+    "sjuxax/hermes-agent": {
+      "verdict": "rejected",
+      "reason": "This is a copy of NousResearch's Hermes Agent under a personal account, apparently a fork or mirror, and Corsair appears only as one entry in a plugin catalog file rather than as the project's own use.",
+      "date": "2026-12-07"
+    },
+    "bayes-institute/yc_startup_explorer": {
+      "verdict": "rejected",
+      "reason": "This is a YC company scraper whose only Corsair mention is scraped text about Corsair in a data file, with no Corsair dependency, import or MCP config.",
+      "date": "2026-12-07"
     }
   }
 }
