@@ -539,6 +539,21 @@
       "verdict": "rejected",
       "reason": "This is a YC company scraper whose only Corsair mention is scraped text about Corsair in a data file, with no Corsair dependency, import or MCP config.",
       "date": "2026-12-07"
+    },
+    "nastechresearch/nastech-agent": {
+      "verdict": "rejected",
+      "reason": "This looks like a rebranded copy of Nous Research's Hermes Agent, and its Corsair use is limited to one MCP catalog entry (plugin-catalog/corsair.yaml) among many, so Corsair is not its integration layer.",
+      "date": "2026-12-10"
+    },
+    "carcc-ocade/ocade-agi": {
+      "verdict": "rejected",
+      "reason": "This is a rebranded copy of an existing agent (Hermes Agent with inherited upstream MIT code), and Corsair appears only as one entry in a plugin catalog file rather than as a core integration the project is built on.",
+      "date": "2026-12-10"
+    },
+    "cxnaive/hermes-agent-llbot": {
+      "verdict": "rejected",
+      "reason": "This is an unchanged copy of NousResearch's Hermes Agent, where Corsair appears only as one entry in a plugin catalog rather than as the project's own work.",
+      "date": "2026-12-10"
     }
   }
 }
