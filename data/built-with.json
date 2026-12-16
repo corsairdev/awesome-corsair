@@ -2462,6 +2462,30 @@
       "added": "2026-12-04",
       "verified": false,
       "image": null
+    },
+    {
+      "id": "openmarketing-agency",
+      "name": "Open Marketing Agency",
+      "url": "https://github.com/openmarketing-agency/openmarketing.agency",
+      "repo": "openmarketing-agency/openmarketing.agency",
+      "author": "@openmarketing-agency",
+      "category": "framework-integrations",
+      "kind": [
+        "oss"
+      ],
+      "lang": [
+        "Python",
+        "TypeScript"
+      ],
+      "corsair": [
+        "mcp"
+      ],
+      "description": "Self-hosted workspace where Hermes agents plan and run marketing campaigns, with tool connections through MCP servers including Corsair.",
+      "event": "",
+      "hosted": false,
+      "added": "2026-12-16",
+      "verified": false,
+      "image": null
     }
   ]
 }

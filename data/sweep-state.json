@@ -554,6 +554,46 @@
       "verdict": "rejected",
       "reason": "This is an unchanged copy of NousResearch's Hermes Agent, where Corsair appears only as one entry in a plugin catalog rather than as the project's own work.",
       "date": "2026-12-10"
+    },
+    "openmarketing-agency/openmarketing.agency": {
+      "verdict": "accepted",
+      "reason": "An independent self-hosted marketing agent workspace that ships a Corsair plugin catalog entry pointing at the Corsair MCP server.",
+      "date": "2026-12-16"
+    },
+    "leemiracle/work4ai": {
+      "verdict": "rejected",
+      "reason": "This is a Chinese AI knowledge base where Corsair appears only in a mirrored DeepWiki markdown page about corsairdev/corsair, with no Corsair dependency, imports or MCP config.",
+      "date": "2026-12-16"
+    },
+    "callenflynn/remy": {
+      "verdict": "rejected",
+      "reason": "Remy is a derivative of Hermes Agent, and Corsair appears only as one MCP entry in a plugin catalog subfolder rather than as a core part of the project.",
+      "date": "2026-12-16"
+    },
+    "corpusiq/hermes-production-playbook": {
+      "verdict": "rejected",
+      "reason": "This is a large documentation collection where Corsair appears only as a catalog page in a subfolder (an MCP server listing that mentions mcp.corsair.dev), so the project itself is not built on Corsair.",
+      "date": "2026-12-16"
+    },
+    "chainchopper/nirvana-runtime": {
+      "verdict": "rejected",
+      "reason": "It is a rebranded copy of NousResearch hermes-agent whose only Corsair trace is one MCP catalog entry, so it is effectively a fork and not an original project built on Corsair.",
+      "date": "2026-12-16"
+    },
+    "m1ck5k1/hermes-agent-mirror": {
+      "verdict": "rejected",
+      "reason": "This is a read-only mirror of NousResearch/hermes-agent with no local changes, so it is a copy of another project rather than original work, and Corsair appears only as one catalog entry among many.",
+      "date": "2026-12-16"
+    },
+    "jasperan/orahermes-agent": {
+      "verdict": "rejected",
+      "reason": "It is a fork of NousResearch/hermes-agent, and the Corsair MCP URL only appears in an upstream plugin catalog entry rather than in anything this project built.",
+      "date": "2026-12-16"
+    },
+    "harsh0675/atlas": {
+      "verdict": "rejected",
+      "reason": "This is a rebranded copy of NousResearch Hermes Agent where Corsair appears only as one entry in a bundled plugin catalog, not as a project built on Corsair.",
+      "date": "2026-12-16"
     }
   }
 }

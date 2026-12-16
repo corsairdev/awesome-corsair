@@ -1269,3 +1269,18 @@
   created: 2026-11-03
   added: 2026-12-04
   verified: false
+
+- id: openmarketing-agency
+  name: Open Marketing Agency
+  url: https://github.com/openmarketing-agency/openmarketing.agency
+  repo: openmarketing-agency/openmarketing.agency
+  author: "@openmarketing-agency"
+  category: framework-integrations
+  kind: [oss]
+  lang: [py, ts]
+  corsair: [mcp]
+  evidence: oma-agent/plugin-catalog/corsair.yaml holds the mcp.corsair.dev server URL as a plugin catalog entry.
+  description: Self-hosted workspace where Hermes agents plan and run marketing campaigns, with tool connections through MCP servers including Corsair.
+  created: 2026-11-20
+  added: 2026-12-16
+  verified: false
