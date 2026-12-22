@@ -2466,9 +2466,9 @@
     {
       "id": "openmarketing-agency",
       "name": "Open Marketing Agency",
-      "url": "https://github.com/openmarketing-agency/openmarketing.agency",
-      "repo": "openmarketing-agency/openmarketing.agency",
-      "author": "@openmarketing-agency",
+      "url": "https://github.com/useoma/openmarketing.agency",
+      "repo": "useoma/openmarketing.agency",
+      "author": "@useoma",
       "category": "framework-integrations",
       "kind": [
         "oss"

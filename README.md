@@ -144,7 +144,7 @@ Corsair connects apps and agents to 700+ integrations (Gmail, Slack, GitHub, Goo
 
 - [Avintra](https://github.com/aventisia/avintra) - An enterprise agent and workflow platform that runs Corsair as an internal sidecar for app actions and OAuth across 287 plugins. `TypeScript` `uses gmail, googlecalendar, github +284`
 - [McBot Studio](https://mcbot.studio) - Desktop app for drawing a team of AI agents as a graph and compiling it into a runnable Hermes Agent setup on your computer. ([Source Code](https://github.com/CasperCrypto/mcbot)) `TypeScript` `Python` `uses mcp`
-- [Open Marketing Agency](https://github.com/openmarketing-agency/openmarketing.agency) - Self-hosted workspace where Hermes agents plan and run marketing campaigns, with tool connections through MCP servers including Corsair. `Python` `TypeScript` `uses mcp`
+- [Open Marketing Agency](https://github.com/useoma/openmarketing.agency) - Self-hosted workspace where Hermes agents plan and run marketing campaigns, with tool connections through MCP servers including Corsair. `Python` `TypeScript` `uses mcp`
 
 <sup>[back to top](#readme)</sup>
 
